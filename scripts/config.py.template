@@ -1,0 +1,10 @@
+# 配置文件模板
+# 使用前请将此文件重命名为 config.py，并填入你的 APIMart API Key
+
+# 在此填写你的 APIMart API Key
+# 申请地址：https://apimart.ai
+API_KEY = "你的API密钥"
+
+# 可选：其他配置
+# API_ENDPOINT = "https://api.apimart.ai/v1/chat/completions"
+# API_MODEL = "gemini-3.1-flash-image-preview"
